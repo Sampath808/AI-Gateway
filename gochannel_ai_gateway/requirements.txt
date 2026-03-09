@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+requests
+redis
+opentelemetry-api
+opentelemetry-sdk
+pydantic
+openai>=1.0.0
+anthropic>=0.18.0
+google-genai>=0.2.0
+httpx
